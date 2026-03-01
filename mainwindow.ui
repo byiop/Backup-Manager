@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>760</width>
+    <height>580</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Backup Application</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <item>
+     <widget class="QLabel" name="labelSources">
+      <property name="text">
+       <string>Объекты копирования (что копируем)</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QListWidget" name="sourceList"/>
+    </item>
+
+    <item>
+     <widget class="QLabel" name="labelDestination">
+      <property name="text">
+       <string>Путь копирования (куда копируем)</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QLineEdit" name="destinationEdit">
+      <property name="placeholderText">
+       <string>Папка назначения</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QComboBox" name="strategyComboBox">
+      <item><property name="text"><string>Перезаписывать (Overwrite)</string></property></item>
+      <item><property name="text"><string>Пропускать существующие (Skip)</string></property></item>
+      <item><property name="text"><string>Сравнить и пропустить (Compare)</string></property></item>
+     </widget>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="buttonLayout">
+
+      <item>
+       <widget class="QPushButton" name="addSourceButton">
+        <property name="text">
+         <string>Объект копирования</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="setDestinationButton">
+        <property name="text">
+         <string>Путь копирования</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="restoreButton">
+        <property name="text">
+         <string>Восстановить</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="startButton">
+        <property name="text">
+         <string>Начать</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="pauseButton">
+        <property name="text">
+         <string>Пауза</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="cancelButton">
+        <property name="text">
+         <string>Отмена</string>
+        </property>
+       </widget>
+      </item>
+
+     </layout>
+    </item>
+
+    <item>
+     <widget class="QProgressBar" name="progressBar">
+      <property name="value">
+       <number>0</number>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QPlainTextEdit" name="logEdit">
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
